@@ -303,7 +303,7 @@
 		function renderBlocks() {
 			blocksEl.innerHTML = '';
 			if ( ! currentPt || ! allBlocks.length ) {
-				blocksEl.innerHTML = '<div style="padding:24px 20px;color:#888;font-size:13px;">' + escHtml( __( 'No blocks available.', 'npx-block-manager' ) ) + '</div>';
+				blocksEl.innerHTML = '<div class="npx-bm-empty">' + escHtml( __( 'No blocks available.', 'npx-block-manager' ) ) + '</div>';
 				return;
 			}
 
@@ -348,7 +348,7 @@
 		if ( postTypes.length ) {
 			switchPt( postTypes[ 0 ].name );
 		} else {
-			blocksEl.innerHTML = '<div style="padding:24px 20px;color:#888;font-size:13px;">' + escHtml( __( 'No post types with the block editor found.', 'npx-block-manager' ) ) + '</div>';
+			blocksEl.innerHTML = '<div class="npx-bm-empty">' + escHtml( __( 'No post types with the block editor found.', 'npx-block-manager' ) ) + '</div>';
 		}
 	}
 

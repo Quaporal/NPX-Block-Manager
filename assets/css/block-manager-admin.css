@@ -393,7 +393,7 @@ h1.npx-bm-h1 {
 
 	input:focus-visible {
 		outline-offset: 0.125rem;
-		outline: 0.125rem solid #16a4da;
+		outline: 0.125rem solid #0da9dd;
 		box-shadow: none
 	}
 
@@ -443,7 +443,7 @@ h1.npx-bm-h1 {
 		border: none;
 		background-color: rgba(0, 0, 0, 0);
 		text-decoration: underline;
-		color: #16a4da
+		color: #0da9dd
 	}
 }
 
@@ -905,6 +905,13 @@ h1.npx-bm-h1 {
 	color: #3d3e40;
 }
 
+/* Empty state shown in place of the block list. */
+.npx-bm-empty {
+	padding: 24px 20px;
+	color: #858789;
+	font-size: 0.8125rem;
+}
+
 .npx-bm-loader-pulse-wrap {
 	display: flex;
 	justify-content: center;
@@ -919,8 +926,8 @@ h1.npx-bm-h1 {
 	width: 8px;
 	height: 8px;
 	border-radius: 50%;
-	background-color: #8568c1;
-	color: #8568c1;
+	background-color: #0da9dd;
+	color: #0da9dd;
 	animation: npx-bm-dot-pulse 1.5s infinite linear;
 	animation-delay: .15s;
 }
@@ -935,8 +942,8 @@ h1.npx-bm-h1 {
 	width: 8px;
 	height: 8px;
 	border-radius: 50%;
-	background-color: #8568c1;
-	color: #8568c1;
+	background-color: #0da9dd;
+	color: #0da9dd;
 }
 
 .npx-bm-loader-pulse::before {
@@ -1035,7 +1042,7 @@ h1.npx-bm-h1 {
 }
 
 .npx-bm-pt-arrow:focus-visible {
-	outline:2px solid #5aa0d8;
+	outline:2px solid #0da9dd;
 	outline-offset:2px
 }
 
@@ -1079,7 +1086,7 @@ h1.npx-bm-h1 {
 }
 
 .npx-bm-pt-tab:focus-visible {
-	outline:2px solid #5aa0d8;
+	outline:2px solid #0da9dd;
 	outline-offset:2px
 }
 
@@ -1167,7 +1174,7 @@ h1.npx-bm-h1 {
 
 .npx-bm-pt-panel__link:hover,
 .npx-bm-pt-panel__link:focus-visible {
-	color:#16a4da;
+	color:#0da9dd;
 	text-decoration:underline
 }
 
