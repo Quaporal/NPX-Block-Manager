@@ -1,0 +1,500 @@
+# Copyright (C) 2026 Quaporal
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: NPX Block Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/npx-block-manager\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-15T22:00:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: npx-block-manager\n"
+
+#. Plugin Name of the plugin
+#: block-manager.php:3
+#: classes/class-npx-bm-admin.php:235
+#: classes/class-npx-bm-admin.php:251
+msgid "NPX Block Manager"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: block-manager.php:4
+msgid "https://github.com/Quaporal/NPX-Block-Manager"
+msgstr ""
+
+#. Description of the plugin
+#: block-manager.php:5
+msgid "Manage WordPress blocks, categories, patterns, and per-post-type block restrictions."
+msgstr ""
+
+#. Author of the plugin
+#: block-manager.php:9
+msgid "Quaporal"
+msgstr ""
+
+#. Author URI of the plugin
+#: block-manager.php:10
+msgid "https://github.com/Quaporal"
+msgstr ""
+
+#: classes/class-npx-bm-admin.php:194
+#: classes/class-npx-bm-admin.php:195
+msgid "Block Manager"
+msgstr ""
+
+#: classes/class-npx-bm-admin.php:262
+#: classes/class-npx-bm-admin.php:315
+#: assets/js/admin/tab-blocks.js:45
+msgid "Blocks"
+msgstr ""
+
+#: classes/class-npx-bm-admin.php:272
+#: classes/class-npx-bm-admin.php:316
+msgid "Categories"
+msgstr ""
+
+#: classes/class-npx-bm-admin.php:283
+msgid "Patterns"
+msgstr ""
+
+#: classes/class-npx-bm-admin.php:291
+#: classes/class-npx-bm-admin.php:317
+#: assets/js/admin/tab-post-types.js:183
+msgid "Post Types"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:80
+msgid "Core patterns"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:81
+msgid "Patterns bundled with WordPress"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:85
+msgid "Remote patterns"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:86
+msgid "Patterns loaded from the WordPress.org pattern directory"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:90
+msgid "Uncategorized patterns"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:91
+msgid "Registered patterns that have no category"
+msgstr ""
+
+#: classes/class-npx-bm-patterns.php:208
+#: classes/class-npx-bm-patterns.php:209
+msgid "Uncategorized"
+msgstr ""
+
+#. translators: %s: block title.
+#: classes/class-npx-bm-rest-blocks.php:32
+#, php-format
+msgid "%s block disabled"
+msgstr ""
+
+#. translators: %s: block title.
+#: classes/class-npx-bm-rest-blocks.php:34
+#, php-format
+msgid "%s block enabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-blocks.php:44
+msgid "All blocks reset successfully."
+msgstr ""
+
+#: classes/class-npx-bm-rest-bulk.php:53
+msgid "Nothing to process."
+msgstr ""
+
+#: classes/class-npx-bm-rest-bulk.php:78
+msgid "All patterns in category disabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-bulk.php:79
+msgid "All patterns in category enabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-bulk.php:83
+msgid "All blocks in category disabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-bulk.php:84
+msgid "All blocks in category enabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-categories.php:52
+msgid "Missing category."
+msgstr ""
+
+#. translators: %s: block title.
+#: classes/class-npx-bm-rest-categories.php:74
+#, php-format
+msgid "%s category updated"
+msgstr ""
+
+#: classes/class-npx-bm-rest-categories.php:94
+msgid "Categories reset successfully."
+msgstr ""
+
+#. translators: %s: pattern title.
+#: classes/class-npx-bm-rest-patterns.php:33
+#, php-format
+msgid "%s pattern disabled"
+msgstr ""
+
+#. translators: %s: pattern title.
+#: classes/class-npx-bm-rest-patterns.php:35
+#, php-format
+msgid "%s pattern enabled"
+msgstr ""
+
+#: classes/class-npx-bm-rest-patterns.php:45
+msgid "All patterns reset successfully."
+msgstr ""
+
+#: classes/class-npx-bm-rest-post-types.php:99
+msgid "Missing post_type."
+msgstr ""
+
+#: classes/class-npx-bm-rest-post-types.php:114
+#: assets/js/admin/post-types-panel.js:128
+msgid "Select at least one post type."
+msgstr ""
+
+#: assets/js/admin/app.js:35
+msgid "Loading blocks…"
+msgstr ""
+
+#: assets/js/admin/app.js:36
+msgid "Loading categories…"
+msgstr ""
+
+#: assets/js/admin/app.js:37
+msgid "Loading patterns…"
+msgstr ""
+
+#: assets/js/admin/app.js:38
+msgid "Loading post types…"
+msgstr ""
+
+#: assets/js/admin/core.js:251
+msgid "Network error."
+msgstr ""
+
+#: assets/js/admin/core.js:278
+msgid "Loading…"
+msgstr ""
+
+#: assets/js/admin/name-list-tab.js:91
+#: assets/js/admin/tab-categories.js:71
+#: assets/js/admin/tab-post-types.js:115
+msgid "Reset"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:34
+msgid "Choose which post types get a tab"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:40
+#: assets/js/admin/post-types-tabbar.js:37
+msgid "Post types"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:45
+msgid "Save"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:46
+msgid "Cancel"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:50
+msgid "Select all"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:51
+msgid "Select none"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:54
+msgid "Post type tabs"
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:57
+msgid "Only post types switched on get a tab. Restrictions already saved for a hidden post type keep applying in the editor."
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:136
+#: assets/js/admin/tab-post-types.js:254
+#: assets/js/admin/tab-post-types.js:300
+msgid "Error saving."
+msgstr ""
+
+#: assets/js/admin/post-types-panel.js:141
+msgid "Post type tabs updated."
+msgstr ""
+
+#: assets/js/admin/post-types-tabbar.js:41
+msgid "Scroll post types left"
+msgstr ""
+
+#: assets/js/admin/post-types-tabbar.js:46
+msgid "Scroll post types right"
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:46
+msgid "Remove unwanted blocks from the block inserter."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:48
+msgid "Toggle blocks on or off to control what appears in the block inserter."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:49
+msgid "Use category switches for bulk updates."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:63
+msgid "Clear all disabled blocks"
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:64
+msgid "Are you sure you want to reset and activate all currently disabled blocks?"
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:65
+msgid "Error resetting blocks."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:66
+msgid "Blocks reset."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:67
+msgid "Error updating block."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:68
+msgid "Block updated."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:69
+#: assets/js/admin/tab-categories.js:192
+#: assets/js/admin/tab-patterns.js:79
+msgid "Error updating category."
+msgstr ""
+
+#: assets/js/admin/tab-blocks.js:70
+#: assets/js/admin/tab-categories.js:186
+#: assets/js/admin/tab-patterns.js:80
+#: assets/js/admin/tab-post-types.js:300
+msgid "Category updated."
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:70
+msgid "Reset all block categories"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:75
+msgid "Reset all block categories to their defaults?"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:80
+#: assets/js/admin/tab-categories.js:86
+msgid "Error resetting categories."
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:91
+msgid "Block Categories"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:92
+msgid "Organize the block inserter by modifying the category of each block."
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:108
+msgid "The Block Categories tab lets you move blocks into categories that better match your editorial workflow."
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:109
+msgid "Changes apply in the inserter UI."
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:115
+msgid "Default"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:116
+msgid "Updated"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:117
+#: assets/js/admin/ui.js:111
+msgid "Filtered"
+msgstr ""
+
+#: assets/js/admin/tab-categories.js:201
+msgid "Update block category"
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:48
+msgid "Block Patterns"
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:49
+msgid "Select patterns to be removed from the pattern selector."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:51
+msgid "Control which synced and local patterns are available in the pattern picker."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:52
+msgid "Use category-level toggles to disable or re-enable pattern sets quickly."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:63
+msgid "Pattern sources"
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:73
+msgid "Clear all disabled patterns"
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:74
+msgid "Are you sure you want to reset the modified Block Patterns?"
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:75
+msgid "Error resetting patterns."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:76
+msgid "Patterns reset."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:77
+msgid "Error updating pattern."
+msgstr ""
+
+#: assets/js/admin/tab-patterns.js:78
+msgid "Pattern updated."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:114
+msgid "Reset all disabled blocks for the selected post type"
+msgstr ""
+
+#. translators: %s: post type name, e.g. "Posts".
+#: assets/js/admin/tab-post-types.js:123
+#, js-format
+msgid "Reset all disabled blocks for “%s”?"
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:133
+msgid "Post type reset."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:135
+#: assets/js/admin/tab-post-types.js:161
+msgid "Error resetting."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:145
+msgid "Reset disabled blocks for every post type"
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:146
+msgid "Reset all"
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:150
+msgid "Reset all disabled blocks for every post type?"
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:159
+msgid "All post types reset."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:184
+msgid "Restrict blocks per post type. Disabled blocks are hidden from editors of that post type only."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:205
+msgid "Post Type rules apply only to editors of the selected content type."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:206
+msgid "Use this when different teams need different block sets for posts, pages, or custom types."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:256
+msgid "Post type block updated."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:315
+msgid "No blocks available."
+msgstr ""
+
+#: assets/js/admin/tab-post-types.js:360
+msgid "No post types with the block editor found."
+msgstr ""
+
+#: assets/js/admin/ui.js:109
+msgid "Active"
+msgstr ""
+
+#: assets/js/admin/ui.js:110
+msgid "Disabled"
+msgstr ""
+
+#: assets/js/admin/ui.js:121
+msgid "Current status"
+msgstr ""
+
+#: assets/js/admin/ui.js:127
+msgid "Search…"
+msgstr ""
+
+#: assets/js/admin/ui.js:128
+msgid "Search"
+msgstr ""
+
+#. translators: %s: category title.
+#: assets/js/admin/ui.js:159
+#: assets/js/admin/ui.js:269
+#, js-format
+msgid "Toggle all in %s"
+msgstr ""
+
+#: assets/js/admin/ui.js:162
+msgid "Toggle all blocks in this category"
+msgstr ""
+
+#: assets/js/admin/ui.js:186
+msgid "What's This?"
+msgstr ""
+
+#: assets/js/admin/ui.js:272
+msgid "Toggle all in this category"
+msgstr ""
+
+#. translators: %s: parent block title, e.g. "Embed".
+#: assets/js/admin/ui.js:303
+#, js-format
+msgid "%s Variation:"
+msgstr ""
+
+#: assets/js/admin/ui.js:325
+msgid "This item has been disabled via a hook and cannot be modified."
+msgstr ""
