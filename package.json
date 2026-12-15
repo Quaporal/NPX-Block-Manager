@@ -1,0 +1,20 @@
+{
+	"name": "npx-block-manager",
+	"version": "1.0.0",
+	"description": "Development tooling for the NPX Block Manager WordPress plugin.",
+	"private": true,
+	"license": "GPL-3.0-or-later",
+	"scripts": {
+		"lint:js": "eslint assets/js",
+		"lint:js:fix": "eslint assets/js --fix",
+		"check:version": "node scripts/check-version.js",
+		"build:zip": "node scripts/build-zip.js"
+	},
+	"devDependencies": {
+		"@wordpress/eslint-plugin": "^29.0.0",
+		"eslint": "^10.0.0",
+		"globals": "^16.0.0",
+		"prettier": "^3.0.0",
+		"typescript": "^5.0.0"
+	}
+}

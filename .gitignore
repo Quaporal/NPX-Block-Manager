@@ -1,0 +1,21 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+
+# Tooling caches
+.phpcs-cache
+.eslintcache
+.phpunit.result.cache
+
+# Release builds
+/dist/
